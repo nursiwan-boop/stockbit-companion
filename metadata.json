@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Stockbit Companion - Investor & Trader Guide",
+  "description": "A comprehensive web application designed as a companion for Stockbit users, providing educational tools, macro/micro analysis, and strategic investment planning based on professional Indonesian stock trading principles.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
